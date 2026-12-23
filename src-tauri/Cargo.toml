@@ -1,0 +1,24 @@
+[package]
+name = "buffloexplorer"
+version = "0.30.0"
+description = "OMA-Explorer - Linux file explorer with terminal, zip-as-folder, image viewer, git client"
+authors = ["Bufflo"]
+edition = "2021"
+
+[lib]
+name = "buffloexplorer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+explorer-core = { path = "../crates/explorer-core" }
+buildtest-core = { path = "../crates/buildtest-core" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
