@@ -1,5 +1,7 @@
 # OMA-Explorer v30 (0.30.0)
 
+![OMA-Explorer screenshot](docs/screenshot.png)
+
 > v30 (0.30.0): renamed from BuffloExplorer to OMA-Explorer (OMA- = public distribution, Bufflo = internal). No feature change. Do not build v29 or older for distribution.
 
 
