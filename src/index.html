@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="beige">
+<head>
+<meta charset="utf-8">
+<title>OMA-Explorer</title>
+<link rel="stylesheet" href="vendor/xterm.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- DESIGN (Bufflo, 2026-12-22 14:33 KST, v19): main screen is
+     2x2 = 4 panes, each with its own tab bar. Features run as tabs
+     inside their pane. The right panel is SETTINGS ONLY (dialogs and
+     image viewer share it). No separate section beside/below, no
+     bottom bar, no screen-covering popup. -->
+<div id="app">
+  <!-- layout grid: 1x1 / 1x2 side by side / 2x1 stacked / 2x2 four panes -->
+  <div id="layoutbar">
+    <span id="layout-label">Layout</span>
+    <button data-layout="1x1" class="layout-btn" title="1×1">1×1</button>
+    <button data-layout="1x2" class="layout-btn" title="1×2">1×2</button>
+    <button data-layout="2x1" class="layout-btn" title="2×1">2×1</button>
+    <button data-layout="2x2" class="layout-btn on" title="2×2">2×2</button>
+    <span class="layout-hint">창 탭 ＋로 기능 추가 · 드래그 복사 · Shift+드래그 이동 · 설정은 오른쪽 패널</span>
+    <div class="spacer"></div>
+    <button id="feat-bm-btn" class="icon-btn wide" title="기능 북마크 (오른쪽 패널)">⭐ 북마크</button><button id="new-window-btn" class="icon-btn wide" title="새 창 열기">🪟 새 창</button><button id="rc-btn" class="icon-btn wide" title="rclone">☁ rclone</button><button id="dock-btn" class="icon-btn wide" title="Dock">🚀 Dock</button><button id="bk-btn" class="icon-btn wide" title="Backup">💾 백업·복원</button><button id="ftp-btn" class="icon-btn wide" title="FTP">📡 FTP</button><button id="ssh-btn" class="icon-btn wide" title="SSH">🔑 SSH</button><button id="net-btn" class="icon-btn wide" title="Network drive">🌐 네트워크 드라이브</button><button id="bt-btn" class="icon-btn wide" title="BuildTest">🔨 BuildTest</button><button id="ts-btn" class="icon-btn wide" title="TreeSize">🌳 TreeSize</button><select id="theme-sel" title="Theme"></select>
+    <button id="lang-btn" class="icon-btn wide" title="Language / 언어">한국어</button>
+  </div>
+  <div id="workspace">
+    <div id="sets" class="layout-1x1">
+      <section class="pane-set active" data-set="0"></section>
+      <section class="pane-set hidden" data-set="1"></section>
+      <section class="pane-set hidden" data-set="2"></section>
+      <section class="pane-set hidden" data-set="3"></section>
+    </div>
+    <!-- v19: right panel is SETTINGS ONLY. Feature display (lists,
+         trees, dock icons) lives in the 2x2 pane tabs. -->
+    <aside id="side-panel" class="hidden">
+      <div id="settings-panel" class="side-pane hidden"></div>
+      <div id="dialog-panel" class="side-pane hidden"></div>
+      <div id="viewer-panel" class="side-pane hidden"></div>
+    </aside>
+  </div>
+  <div id="version">omaexplorer-v31 · v0.31.0</div>
+</div>
+<div id="ctx" class="hidden"></div>
+<div id="hover-info" class="hidden" role="tooltip"></div>
+<div id="toast" class="hidden"></div>
+<script src="vendor/xterm.js"></script>
+<script src="app.js"></script>
+<script src="feat19.js"></script>
+<script src="feat20.js"></script>
+<script src="feat21.js"></script>
+<script src="feat22.js"></script>
+<script src="feat23.js"></script>
+<script src="feat25.js"></script>
+<script src="feat26.js"></script>
+</body>
+</html>
