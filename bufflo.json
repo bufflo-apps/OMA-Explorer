@@ -5,7 +5,7 @@
  "kind": "linux",
  "version": "v31",
  "display_version": "0.31.0",
- "released_at": "2026-12-25",
+ "released_at": "2026-12-27",
  "summary": "zip 파일명으로 자동 인식됐어요 (studio json 없음)",
  "category": "데스크톱·유틸리티",
  "title_ko": "OMA-Explorer",
