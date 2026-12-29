@@ -1,0 +1,17 @@
+[package]
+name = "explorer-core"
+version = "0.6.0"
+edition = "2021"
+description = "OMA-Explorer core logic (files, zip-as-folder, git, trash, PTY terminal)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+zip = { version = "2", default-features = false, features = ["deflate", "bzip2", "zstd", "time"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+base64 = "0.22"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
