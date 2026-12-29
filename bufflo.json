@@ -3,7 +3,7 @@
  "name": "OMA-Explorer",
  "repo_name": "OMA-Explorer",
  "kind": "linux",
- "version": "v31",
+ "version": "v37",
  "display_version": "0.31.0",
  "released_at": "2026-12-30",
  "summary": "zip 파일명으로 자동 인식됐어요 (studio json 없음)",
@@ -19,7 +19,7 @@
  "install_en": "",
  "file_name": "",
  "github_url": "https://github.com/bufflo-apps/OMA-Explorer",
- "download_url": "https://github.com/bufflo-apps/OMA-Explorer/releases/download/v0.31.0/omaexplorer-v31.deb",
+ "download_url": "https://github.com/bufflo-apps/OMA-Explorer/releases/download/v0.31.0/omaexplorer-v37.deb",
  "icon_url": "https://raw.githubusercontent.com/bufflo-apps/OMA-Explorer/main/docs/icon.png",
  "screenshot_url": ""
 }
